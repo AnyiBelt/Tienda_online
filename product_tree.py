@@ -8,7 +8,7 @@ class nodoProducto:
         self.izquierdo = None
         self.derecho = None
         
-    def to_dic(self) -> dict:
+    def to_dict(self) -> dict:
         return{
         "id_producto":self.id_product,
         "nombre":self.name,
@@ -80,6 +80,6 @@ class ArbolBTSProductos:
     def _inorder_recursivo(self, actual: nodoProducto, resultado: list):
         if actual is not None:
             self._inorder_recursivo(actual.izquierdo, resultado)
-            resultado.append(actual.to_dic())
+            resultado.append(actual.to_dict())
             self._inorder_recursivo(actual.derecho,resultado)
             

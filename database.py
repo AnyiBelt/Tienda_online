@@ -1,10 +1,13 @@
- import os 
- from dotenv import load_dotenv 
- 
+import os 
+import mysql.connector
+from mysql.connector import Error
+from dotenv import load_dotenv 
+
 load_dotenv()
- 
-DB_HOST = os.getenv("DB\_HOST", "localhost") 
-DB_PORT = os.getenv("DB\_PORT", "3306") 
-DB_USER = os.getenv("DB\_USER") 
-DB_PASSWORD = os.getenv("DB\_PASSWORD") 
-DB_NAME = os.getenv("DB\_NAME")
+
+DB_HOST = os.getenv("DB_HOST", "localhost") 
+DB_PORT = os.getenv("DB_PORT", "3306") 
+DB_USER = os.getenv("DB_USER","root") 
+DB_PASSWORD = os.getenv("DB_PASSWORD","") 
+DB_NAME = os.getenv("DB_NAME","tienda_db")
+

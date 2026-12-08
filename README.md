@@ -1,4 +1,4 @@
-# 🛒 Sistema Integrador de Gestión de Pedidos e Inventario (Backend REST API) 
+# Sistema Integrador de Gestión de Pedidos e Inventario (Backend REST API) 
 
 Sistema backend desarrollado en **Python** con el framework **Flask**, que combina persistencia de datos relacional en **MySQL** con estructuras de datos eficientes en memoria (**Árbol Binario de Búsqueda - BST** para el catálogo de productos y **Lista Enlazada** para la administración de pedidos).
 

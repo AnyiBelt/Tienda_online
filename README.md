@@ -20,5 +20,5 @@ Sistema backend desarrollado en **Python** con el framework **Flask**, que combi
  ├── database.py                # Conexión a MySQL con mysql-connector-python 
  ├── main.py                    # Servidor Flask, endpoints REST y carga inicial 
  ├── orderlist.py               # Implementación de la Lista Enlazada para pedidos 
- ├── product\_tree.py           # Implementación del Árbol BST para productos 
+ ├── product_tree.py           # Implementación del Árbol BST para productos 
  └── requirements.txt           # Dependencias del proyecto (Flask, python-dotenv, etc.)
